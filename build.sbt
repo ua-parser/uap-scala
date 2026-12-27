@@ -18,8 +18,8 @@ val scalac2Flags = Seq(
 )
 
 lazy val commonSettings = Seq(
-  scalaVersion       := "3.10.0",
-  crossScalaVersions := Seq("2.12.21", "3.10.0", "3.3.7"),
+  scalaVersion       := "3.10.1",
+  crossScalaVersions := Seq("2.12.21", "3.10.1", "3.3.7"),
   scalacOptions      := {
     CrossVersion.partialVersion(scalaVersion.value) match {
       case Some((3, _)) =>
